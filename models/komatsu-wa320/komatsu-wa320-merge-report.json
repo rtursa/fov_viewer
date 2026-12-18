@@ -1,0 +1,72 @@
+{
+  "scans": [
+    "Komatsu WA320.obj",
+    "Komatsu WA320.obj"
+  ],
+  "links": {
+    "BASE": {
+      "reference": "Komatsu WA320.obj",
+      "reference_faces": 34336,
+      "added": [
+        {
+          "scan": "Komatsu WA320.obj",
+          "faces": 30395,
+          "median_gap_before_m": 0.13,
+          "median_gap_after_m": 0.084,
+          "icp_shift_m": 0.234,
+          "icp_rot_deg": 10.0,
+          "result": "rejected (ICP moved too far or did not converge; scan part not merged)"
+        }
+      ],
+      "merged_faces": 34336
+    },
+    "FRONT_FRAME": {
+      "reference": "Komatsu WA320.obj",
+      "reference_faces": 11654,
+      "added": [
+        {
+          "scan": "Komatsu WA320.obj",
+          "faces": 10749,
+          "median_gap_before_m": 0.086,
+          "median_gap_after_m": 0.08,
+          "icp_shift_m": 0.162,
+          "icp_rot_deg": 3.5,
+          "result": "rejected (ICP moved too far or did not converge; scan part not merged)"
+        }
+      ],
+      "merged_faces": 11654
+    },
+    "LIFT_ARM": {
+      "reference": "Komatsu WA320.obj",
+      "reference_faces": 5331,
+      "added": [
+        {
+          "scan": "Komatsu WA320.obj",
+          "faces": 3407,
+          "median_gap_before_m": 0.081,
+          "median_gap_after_m": 0.072,
+          "icp_shift_m": 0.101,
+          "icp_rot_deg": 3.6,
+          "result": "rejected (ICP moved too far or did not converge; scan part not merged)"
+        }
+      ],
+      "merged_faces": 5331
+    },
+    "SHOVEL": {
+      "reference": "Komatsu WA320.obj",
+      "reference_faces": 4751,
+      "added": [
+        {
+          "scan": "Komatsu WA320.obj",
+          "faces": 1153,
+          "median_gap_before_m": 0.19,
+          "median_gap_after_m": 0.153,
+          "icp_shift_m": 0.561,
+          "icp_rot_deg": 176.1,
+          "result": "rejected (ICP moved too far or did not converge; scan part not merged)"
+        }
+      ],
+      "merged_faces": 4751
+    }
+  }
+}

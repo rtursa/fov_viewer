@@ -1,0 +1,55 @@
+{
+  "spec_urdf": "komatsu-wa320.urdf",
+  "scan": "Komatsu WA320.obj + Komatsu WA320.obj",
+  "scan_pose": {
+    "J_ARTIC": -0.0114,
+    "J_LIFT": -0.579,
+    "J_EE_PITCH": 1.2622
+  },
+  "fit_quality": {
+    "scan_points_within_25cm_of_model": 0.485,
+    "model_surface_seen_by_scan": 0.699
+  },
+  "links": {
+    "BASE": {
+      "scan_faces": 34092,
+      "used": "scan mesh visual + spec primitive collision",
+      "dropped_fragment_faces": 244,
+      "scan_extent_m": [
+        4.54,
+        2.91,
+        3.51
+      ]
+    },
+    "FRONT_FRAME": {
+      "scan_faces": 11599,
+      "used": "scan mesh visual + spec primitive collision",
+      "dropped_fragment_faces": 55,
+      "scan_extent_m": [
+        2.99,
+        2.91,
+        2.35
+      ]
+    },
+    "LIFT_ARM": {
+      "scan_faces": 5272,
+      "used": "scan mesh visual + spec primitive collision",
+      "dropped_fragment_faces": 59,
+      "scan_extent_m": [
+        3.27,
+        2.25,
+        1.33
+      ]
+    },
+    "SHOVEL": {
+      "scan_faces": 4665,
+      "used": "scan mesh visual + spec primitive collision",
+      "dropped_fragment_faces": 86,
+      "scan_extent_m": [
+        1.57,
+        3.11,
+        1.94
+      ]
+    }
+  }
+}

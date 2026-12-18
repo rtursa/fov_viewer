@@ -1,0 +1,53 @@
+machine: linkbelt260
+name: Link-Belt 260 X4S hydraulic excavator
+config: 5.85 m HD boom, 3.00 m arm, 800 mm shoes, standard cab (X4S and 3.00 m arm assumed; NOT confirmed on the machine)
+units: N m (torque at the joint)
+notes:
+- plus/minus follow the URDF joint sign convention in the URDF header
+- 'verified: true only where the number is printed on the spec sheet'
+- refine with nova-scan torque once pins are read off the scan
+sources:
+- 'Link-Belt 260 X4S brochure (specs p16-19; travel-dimension drawing p19 saved as linkbelt260-dimensions.png): https://en.lbxco.com/wp-content/uploads/2023/03/Link-Belt-260-X4S-Brochure.pdf'
+- 'Reference photo: Kirby-Smith 260 X4S product image (linkbelt260-photo.png)'
+joints:
+  J_TURN:
+    plus_nm: 74900.0
+    minus_nm: 74900.0
+    source: 'spec: max swing torque'
+    verified: true
+  J_BOOM:
+    plus_nm: 607241
+    minus_nm: 316197
+    source: 'estimate: 2 x 130/90 mm cylinder(s) at 34.3 MPa x 0.95 x 0.70 m moment arm (moment arm estimated = 0.12 x boom length)'
+    verified: false
+    gravity_full_reach_nm: 408010
+    margin_vs_gravity: 1.49
+  J_STICK:
+    plus_nm: 548137
+    minus_nm: 548137
+    source: spec ISO stick digging force 120 kN x stick pin->tip 4.57 m (ISO 6015 radius). The ISO force is stick-in (crowd) = minus; stick-out
+      assumed equal
+    verified: false
+    cylinder_force_kn: 538.1
+    implied_moment_arm_m: 1.019
+  J_EE_PITCH:
+    plus_nm: 253986
+    minus_nm: 253986
+    source: spec ISO bucket digging force 162 kN x bucket radius 1.57 m (radius fitted to spec working ranges); dump direction assumed equal
+    verified: false
+    cylinder_force_kn: 432.5
+    implied_moment_arm_m: 0.587
+kinematics:
+  Lb: 5.85
+  Ls: 3.0
+  k_min: -0.65
+  k_max: 2.7
+  xf: 0.1511
+  zf: 1.9873
+  a_min: -0.8314
+  a_max: 0.9961
+  s_min: 0.4985
+  s_max: 2.5498
+  Lk: 1.5678
+kinematics_note: zf = boom-foot pin height above ground, Lk = bucket pin to tip, a/s/k = boom/stick/bucket ranges (rad)
+z_turn_m: 1.06

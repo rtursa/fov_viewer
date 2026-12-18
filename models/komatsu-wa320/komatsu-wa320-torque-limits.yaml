@@ -1,0 +1,31 @@
+machine: komatsu-wa320
+name: Komatsu WA320-8 wheel loader
+config: standard boom, 2.8 m3 general-purpose bucket pin-on B.O.C., 20.5R25 tyres (bucket NOT confirmed; numbers are the GP pin-on column of the
+  brochure table)
+units: N m (torque at the joint)
+notes:
+- plus/minus follow the URDF joint sign convention in the URDF header
+- 'verified: true only where the number is printed on the spec sheet'
+- refine with nova-scan torque once pins are read off the scan
+sources:
+- Dimension page p.15 of the brochure, saved as reference image wa320-dimensions.png
+- 'Komatsu WA320-8 brochure (EN-WA320-8-BR01-1226-V6): https://www.komatsu.com/content/dam/komatsu/sales-and-marketing-documents/brochures/wheel-loaders/wa320/EN-WA320-8-BR01-1226-V6.pdf'
+joints:
+  J_ARTIC:
+    plus_nm: 41624
+    minus_nm: 41624
+    verified: false
+    source: 'estimate: steer cylinders 2 x 70 mm (estimated) at 20.7 MPa (spec) x 0.55 m arm'
+  J_LIFT:
+    plus_nm: 287731
+    minus_nm: 189822
+    verified: false
+    source: lift cylinders 2 x 120 mm (spec) at 20.6 MPa (spec) x 0.65 m moment arm (estimated)
+    static_tipping_moment_nm: 418394
+    margin_vs_tipping: 0.69
+  J_EE_PITCH:
+    plus_nm: 185333
+    minus_nm: 185333
+    verified: false
+    source: spec breakout 162 kN x 1.14 m (hinge to 0.1 m behind the edge); dump assumed equal
+    cylinder_force_kn: 345.8

@@ -1,0 +1,92 @@
+{
+  "scans": [
+    "Ex09 330.stl",
+    "12_15_2026.stl"
+  ],
+  "links": {
+    "BASE": {
+      "reference": "Ex09 330.stl",
+      "reference_faces": 29734,
+      "added": [
+        {
+          "scan": "12_15_2026.stl",
+          "faces": 21332,
+          "median_gap_before_m": 0.07,
+          "median_gap_after_m": 0.051,
+          "icp_shift_m": 0.5,
+          "icp_rot_deg": 1.0,
+          "result": "merged",
+          "new_faces_added": 7630
+        }
+      ],
+      "merged_faces": 37364
+    },
+    "CABIN": {
+      "reference": "Ex09 330.stl",
+      "reference_faces": 24627,
+      "added": [
+        {
+          "scan": "12_15_2026.stl",
+          "faces": 13692,
+          "median_gap_before_m": 0.103,
+          "median_gap_after_m": 0.048,
+          "icp_shift_m": 0.504,
+          "icp_rot_deg": 0.6,
+          "result": "merged",
+          "new_faces_added": 2675
+        }
+      ],
+      "merged_faces": 27302
+    },
+    "BOOM": {
+      "reference": "Ex09 330.stl",
+      "reference_faces": 8072,
+      "added": [
+        {
+          "scan": "12_15_2026.stl",
+          "faces": 7360,
+          "median_gap_before_m": 0.06,
+          "median_gap_after_m": 0.031,
+          "icp_shift_m": 0.465,
+          "icp_rot_deg": 0.6,
+          "result": "merged",
+          "new_faces_added": 1365
+        }
+      ],
+      "merged_faces": 9437
+    },
+    "STICK": {
+      "reference": "Ex09 330.stl",
+      "reference_faces": 3756,
+      "added": [
+        {
+          "scan": "12_15_2026.stl",
+          "faces": 5548,
+          "median_gap_before_m": 0.068,
+          "median_gap_after_m": 0.068,
+          "icp_shift_m": 0.124,
+          "icp_rot_deg": 3.5,
+          "result": "merged",
+          "new_faces_added": 3184
+        }
+      ],
+      "merged_faces": 6940
+    },
+    "SHOVEL": {
+      "reference": "12_15_2026.stl",
+      "reference_faces": 6245,
+      "added": [
+        {
+          "scan": "Ex09 330.stl",
+          "faces": 421,
+          "median_gap_before_m": 0.343,
+          "median_gap_after_m": 0.029,
+          "icp_shift_m": 0.861,
+          "icp_rot_deg": 69.8,
+          "result": "rejected (ICP moved too far or did not converge; scan part not merged)"
+        }
+      ],
+      "merged_faces": 6245
+    }
+  }
+}

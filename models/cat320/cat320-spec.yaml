@@ -1,0 +1,47 @@
+id: cat320
+name: "Cat 320 hydraulic excavator (next generation)"
+type: excavator
+config: "5.7 m HD reach boom, 2.9 m HD reach stick, 1.19 m3 HD bucket"
+sources:
+  - "Cat 320 product page (public spec sheet): https://www.cat.com/en_MX/products/new/equipment/excavators/medium-excavators/126534.html"
+  - "Cat 320 brochure CM20241204-01715-b124f (weight 22 600 kg, ISO forces 141/107 kN): https://s7d2.scene7.com/is/content/Caterpillar/CM20241204-01715-b124f"
+  - "Cat 320 Technical Specifications CM20240923-8afa4-9812b (dimensions p4 saved as cat320-dimensions.png; cylinder bores/strokes): https://s7d2.scene7.com/is/content/Caterpillar/CM20240923-8afa4-9812b"
+operating_weight_kg: 22600   # spec (brochure, HD reach boom/stick, HD 1.19 m3)
+undercarriage:
+  track_length_m: 4.45
+  tumbler_length_m: 3.65
+  gauge_m: 2.38
+  shoe_width_m: 0.60          # 2.98 transport width - 2.38 gauge
+  ground_clearance_m: 0.47
+  track_height_m: 0.92        # estimated
+upper:
+  tail_swing_radius_m: 2.83
+  counterweight_clearance_m: 1.05
+  cab_top_height_m: 2.96
+  width_m: 2.78               # spec (upperframe width)
+  cab_width_m: 1.00           # estimated
+  cab_length_m: 1.70          # estimated
+  boom_foot_x_m: 0.15         # estimated
+arm:
+  boom_length_m: 5.70
+  stick_length_m: 2.90
+  bucket_width_m: 1.30        # estimated
+  bucket_tip_radius_m: 1.57   # spec (HD bucket, tech spec p4)
+  boom_bend_deg: 28
+targets:
+  max_reach_ground_m: 9.86
+  max_dig_depth_m: 6.72
+  max_cut_height_m: 9.37
+  max_load_height_m: 6.49
+  min_load_height_m: 2.17
+forces:
+  bucket_iso_kn: 141          # spec (brochure; 153 with Auto Dig)
+  stick_iso_kn: 107           # spec (brochure; 116 with Auto Dig)
+  swing_torque_knm: 82
+  relief_mpa: 35.0
+  heavy_lift_mpa: 38.0
+masses_kg: {boom: 1900, stick: 1000, bucket: 950, payload: 2000}
+cylinders:
+  boom: {count: 2, bore_mm: 120, stroke_mm: 1260, rod_mm: 85, estimated: false, note: "bore/stroke spec, rod estimated"}
+  stick: {count: 1, bore_mm: 140, stroke_mm: 1504, rod_mm: 100, estimated: false, note: "bore/stroke spec, rod estimated"}
+  bucket: {count: 1, bore_mm: 120, stroke_mm: 1104, rod_mm: 85, estimated: false, note: "bore/stroke spec, rod estimated"}

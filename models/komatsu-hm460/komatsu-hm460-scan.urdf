@@ -1,0 +1,186 @@
+<?xml version='1.0' encoding='utf-8'?>
+<robot name="komatsu-hm460">
+  <!--
+Scan-based URDF for komatsu-hm460: built by scan_urdf.py on top of the spec URDF komatsu-hm460.urdf.
+visual = scan mesh of each link (meshes/<LINK>.stl, link frame, metres) from Komatsu 460 wheeled loader.obj + Komatsu 460 top of cab.obj;
+collision = the spec-sheet primitives. Joints, frames, limits and efforts are unchanged from the spec model.
+Scan pose used to cut the parts: {"J_ARTIC": 0.06, "J_DUMP": 0.044}
+-->
+  <material name="scan">
+    <color rgba="0.8 0.8 0.8 1" />
+  </material>
+  <material name="yellow">
+    <color rgba="0.95 0.75 0.1 1" />
+  </material>
+  <material name="grey">
+    <color rgba="0.35 0.35 0.35 1" />
+  </material>
+  <material name="glass">
+    <color rgba="0.4 0.6 0.8 1" />
+  </material>
+  <link name="BASE">
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/BASE.stl" />
+      </geometry>
+      <material name="scan" />
+    </visual>
+    <collision>
+      <origin xyz="1.3500 1.3450 0.9400" rpy="1.5708 0.0000 0.0000" />
+      <geometry>
+        <cylinder radius="0.9400" length="0.7500" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="1.3500 -1.3450 0.9400" rpy="1.5708 0.0000 0.0000" />
+      <geometry>
+        <cylinder radius="0.9400" length="0.7500" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="2.4425 0.0000 1.0600" rpy="0.0000 0.0000 0.0000" />
+      <geometry>
+        <box size="4.2850 1.3000 1.0000" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="2.6675 0.0000 1.9500" rpy="0.0000 0.0000 0.0000" />
+      <geometry>
+        <box size="3.8350 2.6000 1.5000" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.7500 0.0000 2.6675" rpy="0.0000 0.0000 0.0000" />
+      <geometry>
+        <box size="1.9000 1.9000 2.1350" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="1.3500 0.0000 1.9600" rpy="0.0000 0.0000 0.0000" />
+      <geometry>
+        <box size="1.6000 3.4500 0.0600" />
+      </geometry>
+    </collision>
+    <inertial>
+      <origin xyz="1.350 0.000 1.200" />
+      <mass value="14805" />
+      <inertia ixx="38222.8" ixy="0" ixz="0" iyy="40704.8" iyz="0" izz="54038.0" />
+    </inertial>
+  </link>
+  <link name="ROOF">
+  </link>
+  <joint name="BASE_TO_ROOF" type="fixed">
+    <parent link="BASE" />
+    <child link="ROOF" />
+    <origin xyz="0.7500 0.0000 3.7350" rpy="0.0000 0.0000 0.0000" />
+  </joint>
+  <link name="REAR_FRAME">
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/REAR_FRAME.stl" />
+      </geometry>
+      <material name="scan" />
+    </visual>
+    <collision>
+      <origin xyz="-3.0900 1.3450 0.9400" rpy="1.5708 0.0000 0.0000" />
+      <geometry>
+        <cylinder radius="0.9400" length="0.7500" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-3.0900 -1.3450 0.9400" rpy="1.5708 0.0000 0.0000" />
+      <geometry>
+        <cylinder radius="0.9400" length="0.7500" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-5.0600 1.3450 0.9400" rpy="1.5708 0.0000 0.0000" />
+      <geometry>
+        <cylinder radius="0.9400" length="0.7500" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-5.0600 -1.3450 0.9400" rpy="1.5708 0.0000 0.0000" />
+      <geometry>
+        <cylinder radius="0.9400" length="0.7500" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-2.7300 0.0000 1.0100" rpy="0.0000 0.0000 0.0000" />
+      <geometry>
+        <box size="5.8600 1.2000 0.9000" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-4.0750 0.0000 1.9800" rpy="0.0000 0.0000 0.0000" />
+      <geometry>
+        <box size="5.8200 3.4500 0.0600" />
+      </geometry>
+    </collision>
+    <inertial>
+      <origin xyz="-2.530 0.000 1.000" />
+      <mass value="6580" />
+      <inertia ixx="12611.4" ixy="0" ixz="0" iyy="29469.6" iyz="0" izz="39772.1" />
+    </inertial>
+  </link>
+  <joint name="J_ARTIC" type="revolute">
+    <parent link="BASE" />
+    <child link="REAR_FRAME" />
+    <origin xyz="0.0000 0.0000 0.0000" rpy="0.0000 0.0000 0.0000" />
+    <axis xyz="0 0 1" />
+    <limit lower="-0.7854" upper="0.7854" effort="254281" velocity="0.300" />
+  </joint>
+  <link name="BODY">
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/BODY.stl" />
+      </geometry>
+      <material name="scan" />
+    </visual>
+    <collision>
+      <origin xyz="2.2500 0.0000 0.0400" rpy="0.0000 0.0000 0.0000" />
+      <geometry>
+        <box size="6.4000 3.4000 0.0800" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="5.4100 0.0000 0.8900" rpy="0.0000 0.0000 0.0000" />
+      <geometry>
+        <box size="0.0800 3.4000 1.7800" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="2.2500 1.7000 0.8900" rpy="0.0000 0.0000 0.0000" />
+      <geometry>
+        <box size="6.4000 0.0800 1.7800" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="2.2500 -1.7000 0.8900" rpy="0.0000 0.0000 0.0000" />
+      <geometry>
+        <box size="6.4000 0.0800 1.7800" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="5.8000 0.0000 1.8800" rpy="0.0000 0.0000 0.0000" />
+      <geometry>
+        <box size="0.8000 3.4000 0.0800" />
+      </geometry>
+    </collision>
+    <inertial>
+      <origin xyz="2.250 0.000 0.593" />
+      <mass value="6500" />
+      <inertia ixx="8562.5" ixy="0" ixz="0" iyy="29698.0" iyz="0" izz="34262.7" />
+    </inertial>
+  </link>
+  <joint name="J_DUMP" type="revolute">
+    <parent link="REAR_FRAME" />
+    <child link="BODY" />
+    <origin xyz="-5.8850 0.0000 1.4000" rpy="0.0000 0.0000 0.0000" />
+    <axis xyz="0 -1 0" />
+    <limit lower="0.0000" upper="1.2217" effort="1391671" velocity="0.102" />
+  </joint>
+</robot>

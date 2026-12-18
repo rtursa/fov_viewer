@@ -1,0 +1,66 @@
+{
+  "spec_urdf": "cat320.urdf",
+  "scan": "12_14_2026.stl",
+  "scan_pose": {
+    "J_TURN": -0.1358,
+    "J_BOOM": 0.1136,
+    "J_STICK": -0.6055,
+    "J_EE_PITCH": 1.8977
+  },
+  "fit_quality": {
+    "scan_points_within_25cm_of_model": 0.632,
+    "model_surface_seen_by_scan": 0.823
+  },
+  "links": {
+    "BASE": {
+      "scan_faces": 23118,
+      "used": "scan mesh visual + spec primitive collision",
+      "dropped_fragment_faces": 13,
+      "scan_extent_m": [
+        4.53,
+        3.36,
+        1.17
+      ]
+    },
+    "CABIN": {
+      "scan_faces": 21734,
+      "used": "scan mesh visual + spec primitive collision",
+      "dropped_fragment_faces": 57,
+      "scan_extent_m": [
+        4.67,
+        3.09,
+        2.28
+      ]
+    },
+    "BOOM": {
+      "scan_faces": 4852,
+      "used": "scan mesh visual + spec primitive collision",
+      "dropped_fragment_faces": 22,
+      "scan_extent_m": [
+        6.33,
+        1.06,
+        1.6
+      ]
+    },
+    "STICK": {
+      "scan_faces": 3585,
+      "used": "scan mesh visual + spec primitive collision",
+      "dropped_fragment_faces": 71,
+      "scan_extent_m": [
+        3.74,
+        0.76,
+        1.01
+      ]
+    },
+    "SHOVEL": {
+      "scan_faces": 3344,
+      "used": "scan mesh visual + spec primitive collision",
+      "dropped_fragment_faces": 42,
+      "scan_extent_m": [
+        1.98,
+        1.35,
+        1.67
+      ]
+    }
+  }
+}

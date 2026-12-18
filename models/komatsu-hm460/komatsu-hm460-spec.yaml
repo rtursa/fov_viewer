@@ -1,0 +1,37 @@
+id: komatsu-hm460
+name: "Komatsu HM460-6 articulated dump truck"
+type: hauler
+config: "standard body, 29.5R25 tyres (model -6 assumed; dash number NOT confirmed)"
+sources:
+  - "Dimension drawing p.23 of the same sheet, saved as reference image hm460-dimensions.png"
+  - "Komatsu HM460-6 spec sheet (HM460-6-au-spec-2026): https://www.komatsu.com/content/dam/komatsu/sales-and-marketing-documents/brochures/trucks/hm460/HM460-6-au-spec-2026.pdf"
+operating_weight_kg: 32900     # spec (empty)
+payload_kg: 42000              # spec
+frame:
+  overall_length_m: 11.42      # spec drawing (11420)
+  overall_width_m: 3.45        # spec drawing (3450)
+  cab_top_m: 3.735             # spec drawing (3735, overall height to cab top)
+  hood_top_m: 2.70             # estimated
+  front_overhang_m: 3.235      # spec drawing (3235, front of truck to front axle)
+  front_axle_to_hitch_m: 1.35  # spec drawing (1350, front axle to articulation)
+  wheelbase_m: 4.44            # spec drawing (4440, front axle to first rear axle)
+  tandem_spacing_m: 1.97       # spec drawing (1970); rear overhang 1775 follows from the 11420 total
+  tyre_radius_m: 0.94          # estimated (29.5R25 ~1.88 m dia); 1775 on the drawing is the rear overhang
+  tyre_width_m: 0.75           # 29.5 in section
+  tread_m: 2.69                # spec drawing (2690, front view)
+  ground_clearance_m: 0.56     # spec drawing (560)
+  articulation_deg: 45         # spec
+  steer_relief_mpa: 28.4       # spec (hydraulic relief)
+body:
+  length_m: 6.40               # estimated (inside 5.767 spec + walls + tail)
+  width_m: 3.40                # estimated (inside 3196 spec + walls; overall 3450)
+  top_z_m: 3.18                # spec drawing (3180, body top / loading height)
+  pivot_z_m: 1.40              # estimated (drawing: body tail 775 above ground, 25 deg departure)
+  pivot_from_rear_m: 0.95      # estimated
+  dump_deg: 70                 # spec drawing angle (70 deg)
+  dump_time_s: 12              # spec
+  raised_height_m: 7.18        # spec drawing (7180, body raised at 70 deg)
+  mass_kg: 6500                # estimated
+cylinders:
+  steer: {count: 2, bore_mm: 100, rod_mm: 60, estimated: true}
+  hoist: {count: 2, type: telescopic, estimated: true, note: "bore not published"}

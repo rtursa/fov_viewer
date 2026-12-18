@@ -1,0 +1,44 @@
+{
+  "spec_urdf": "komatsu-hm460.urdf",
+  "scan": "Komatsu 460 wheeled loader.obj + Komatsu 460 top of cab.obj",
+  "scan_pose": {
+    "J_ARTIC": 0.0598,
+    "J_DUMP": 0.0445
+  },
+  "fit_quality": {
+    "scan_points_within_25cm_of_model": 0.679,
+    "model_surface_seen_by_scan": 0.656
+  },
+  "links": {
+    "BASE": {
+      "scan_faces": 28321,
+      "used": "scan mesh visual + spec primitive collision",
+      "dropped_fragment_faces": 31,
+      "scan_extent_m": [
+        5.23,
+        3.81,
+        3.76
+      ]
+    },
+    "REAR_FRAME": {
+      "scan_faces": 23400,
+      "used": "scan mesh visual + spec primitive collision",
+      "dropped_fragment_faces": 111,
+      "scan_extent_m": [
+        7.15,
+        3.81,
+        2.67
+      ]
+    },
+    "BODY": {
+      "scan_faces": 12245,
+      "used": "scan mesh visual + spec primitive collision",
+      "dropped_fragment_faces": 165,
+      "scan_extent_m": [
+        7.74,
+        3.75,
+        2.61
+      ]
+    }
+  }
+}

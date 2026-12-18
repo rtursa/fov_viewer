@@ -1,0 +1,53 @@
+machine: cat330
+name: Cat 330 hydraulic excavator (next generation, 2018+)
+config: 6.15 m reach boom, 3.2 m reach stick, 1.76 m3 HD bucket, 800 mm triple-grouser shoes, long undercarriage
+units: N m (torque at the joint)
+notes:
+- plus/minus follow the URDF joint sign convention in the URDF header
+- 'verified: true only where the number is printed on the spec sheet'
+- refine with nova-scan torque once pins are read off the scan
+sources:
+- 'Cat 330 product page (public spec sheet): https://www.cat.com/en_US/products/new/equipment/excavators/medium-excavators/126480.html'
+- 'Cat 330 Technical Specifications (CM20241002-16d52-46ef8, dimensions p4 saved as cat330-dimensions.png; cylinder bores/strokes): https://s7d2.scene7.com/is/content/Caterpillar/CM20241002-16d52-46ef8'
+joints:
+  J_TURN:
+    plus_nm: 110000.0
+    minus_nm: 110000.0
+    source: 'spec: max swing torque'
+    verified: true
+  J_BOOM:
+    plus_nm: 755482
+    minus_nm: 370032
+    source: 'estimate: 2 x 140/100 mm cylinder(s) at 35.0 MPa x 0.95 x 0.74 m moment arm (moment arm estimated = 0.12 x boom length)'
+    verified: false
+    gravity_full_reach_nm: 637158
+    margin_vs_gravity: 1.19
+  J_STICK:
+    plus_nm: 611652
+    minus_nm: 611652
+    source: spec ISO stick digging force 126 kN x stick pin->tip 4.85 m (ISO 6015 radius). The ISO force is stick-in (crowd) = minus; stick-out
+      assumed equal
+    verified: false
+    cylinder_force_kn: 587.6
+    implied_moment_arm_m: 1.041
+  J_EE_PITCH:
+    plus_nm: 296135
+    minus_nm: 296135
+    source: spec ISO bucket digging force 179 kN x bucket radius 1.65 m (radius fitted to spec working ranges); dump direction assumed equal
+    verified: false
+    cylinder_force_kn: 475.9
+    implied_moment_arm_m: 0.622
+kinematics:
+  Lb: 6.15
+  Ls: 3.2
+  k_min: -0.65
+  k_max: 2.7
+  xf: 0.178
+  zf: 2.0762
+  a_min: -0.811
+  a_max: 0.9677
+  s_min: 0.5028
+  s_max: 2.6079
+  Lk: 1.6544
+kinematics_note: zf = boom-foot pin height above ground, Lk = bucket pin to tip, a/s/k = boom/stick/bucket ranges (rad)
+z_turn_m: 1.07

@@ -1,0 +1,7 @@
+{
+  "port": 8765,
+  "open_browser": true,
+  "machine_roots": [
+    "G:/Shared drives/URSA Team File Storage/Equipment/Machines"
+  ]
+}

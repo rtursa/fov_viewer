@@ -1,0 +1,66 @@
+{
+  "spec_urdf": "linkbelt260.urdf",
+  "scan": "Link Belt 260.obj + Link Belt 260.obj + Link Belt 260 top.obj",
+  "scan_pose": {
+    "J_TURN": -0.0339,
+    "J_BOOM": 0.3959,
+    "J_STICK": -2.2478,
+    "J_EE_PITCH": -0.6178
+  },
+  "fit_quality": {
+    "scan_points_within_25cm_of_model": 0.583,
+    "model_surface_seen_by_scan": 0.774
+  },
+  "links": {
+    "BASE": {
+      "scan_faces": 29326,
+      "used": "scan mesh visual + spec primitive collision",
+      "dropped_fragment_faces": 914,
+      "scan_extent_m": [
+        4.89,
+        4.06,
+        1.22
+      ]
+    },
+    "CABIN": {
+      "scan_faces": 22617,
+      "used": "scan mesh visual + spec primitive collision",
+      "dropped_fragment_faces": 947,
+      "scan_extent_m": [
+        4.56,
+        3.17,
+        2.54
+      ]
+    },
+    "BOOM": {
+      "scan_faces": 3618,
+      "used": "scan mesh visual + spec primitive collision",
+      "dropped_fragment_faces": 32,
+      "scan_extent_m": [
+        6.25,
+        1.44,
+        1.69
+      ]
+    },
+    "STICK": {
+      "scan_faces": 4965,
+      "used": "scan mesh visual + spec primitive collision",
+      "dropped_fragment_faces": 184,
+      "scan_extent_m": [
+        3.3,
+        0.67,
+        1.18
+      ]
+    },
+    "SHOVEL": {
+      "scan_faces": 5398,
+      "used": "scan mesh visual + spec primitive collision",
+      "dropped_fragment_faces": 52,
+      "scan_extent_m": [
+        1.71,
+        1.66,
+        1.62
+      ]
+    }
+  }
+}

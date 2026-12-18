@@ -1,0 +1,76 @@
+{
+  "scans": [
+    "Komatsu WA475.obj",
+    "WA475 Komatsu top.obj"
+  ],
+  "links": {
+    "BASE": {
+      "reference": "Komatsu WA475.obj",
+      "reference_faces": 33804,
+      "added": [
+        {
+          "scan": "WA475 Komatsu top.obj",
+          "faces": 39911,
+          "median_gap_before_m": 0.058,
+          "median_gap_after_m": 0.052,
+          "icp_shift_m": 0.073,
+          "icp_rot_deg": 2.1,
+          "result": "merged",
+          "new_faces_added": 12920
+        }
+      ],
+      "merged_faces": 46724
+    },
+    "FRONT_FRAME": {
+      "reference": "Komatsu WA475.obj",
+      "reference_faces": 12650,
+      "added": [
+        {
+          "scan": "WA475 Komatsu top.obj",
+          "faces": 7507,
+          "median_gap_before_m": 0.057,
+          "median_gap_after_m": 0.052,
+          "icp_shift_m": 0.062,
+          "icp_rot_deg": 0.9,
+          "result": "merged",
+          "new_faces_added": 1846
+        }
+      ],
+      "merged_faces": 14496
+    },
+    "LIFT_ARM": {
+      "reference": "Komatsu WA475.obj",
+      "reference_faces": 5119,
+      "added": [
+        {
+          "scan": "WA475 Komatsu top.obj",
+          "faces": 2296,
+          "median_gap_before_m": 0.07,
+          "median_gap_after_m": 0.058,
+          "icp_shift_m": 0.076,
+          "icp_rot_deg": 4.6,
+          "result": "merged",
+          "new_faces_added": 749
+        }
+      ],
+      "merged_faces": 5868
+    },
+    "SHOVEL": {
+      "reference": "Komatsu WA475.obj",
+      "reference_faces": 12143,
+      "added": [
+        {
+          "scan": "WA475 Komatsu top.obj",
+          "faces": 1613,
+          "median_gap_before_m": 0.075,
+          "median_gap_after_m": 0.054,
+          "icp_shift_m": 0.128,
+          "icp_rot_deg": 6.4,
+          "result": "merged",
+          "new_faces_added": 469
+        }
+      ],
+      "merged_faces": 12612
+    }
+  }
+}

@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>NOVA FOV Viewer</title>
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="data:,">
+<script type="importmap">
+{ "imports": { "three": "./vendor/three.module.js", "three/addons/": "./vendor/addons/" } }
+</script>
+</head>
+<body>
+<aside id="side">
+  <h1>NOVA FOV Viewer</h1>
+
+  <section>
+    <label>Machine <select id="machineSel"></select></label>
+    <div class="row">
+      <button id="reimportBtn" title="Look for newer model zips on the shared drive">Refresh models</button>
+      <label class="chk"><input type="checkbox" id="showSpec"> Spec envelope</label>
+    </div>
+    <div id="machineInfo" class="muted"></div>
+  </section>
+
+  <section>
+    <h2>Pose <button id="poseReset" class="small">Reset</button></h2>
+    <div id="joints"></div>
+  </section>
+
+  <section>
+    <h2>Cameras
+      <span class="btns">
+        <button id="camAdd" class="small">Add</button>
+        <button id="camDup" class="small">Copy</button>
+        <button id="camDel" class="small">Delete</button>
+      </span>
+    </h2>
+    <div id="camList"></div>
+    <div id="camEdit"></div>
+    <p class="muted">Tip: hold <b>Shift</b> and click on the machine to move the selected camera there.</p>
+    <div class="row">
+      <button id="saveBtn">Save layout</button>
+      <button id="defaultsBtn" title="Replace the cameras with the starting layout">Default layout</button>
+    </div>
+    <div id="saveMsg" class="muted"></div>
+  </section>
+
+  <section>
+    <h2>Coverage</h2>
+    <label>Colour by
+      <select id="modeSel">
+        <option value="0">Detect a person (px/m)</option>
+        <option value="1">Number of cameras</option>
+        <option value="2">Best camera</option>
+        <option value="3">Off</option>
+      </select>
+    </label>
+    <label>Target height above ground (m) <input type="number" id="targetH" value="0" step="0.1" min="0" max="5"></label>
+    <label>Person detect threshold (px/m) <input type="number" id="thresh" value="25" step="1" min="1"></label>
+    <label>Occlude with
+      <select id="occSel">
+        <option value="scan">Scan mesh</option>
+        <option value="spec">Spec primitives</option>
+      </select>
+    </label>
+    <label class="chk"><input type="checkbox" id="showPeople"> Show people (1.8 m) on a ring at
+      <input type="number" id="peopleR" value="50" step="5" min="2" style="width:4em"> m</label>
+    <div id="legend"></div>
+    <table id="stats"></table>
+    <p class="muted">Rings every 5 m (bold at 10, 20, 50 m). Distance bands are measured from the edge of the machine's footprint. px/m is focal length in pixels over distance: a person needs about 25 px/m to be detected, 1.8 m tall = 45 px.</p>
+  </section>
+
+  <section>
+    <button id="shotBtn">Save screenshot</button>
+  </section>
+</aside>
+
+<main id="view">
+  <canvas id="c"></canvas>
+  <div id="previewLabels"></div>
+  <div id="status"></div>
+</main>
+
+<script type="module" src="app.js"></script>
+</body>
+</html>

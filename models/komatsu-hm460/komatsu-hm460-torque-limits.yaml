@@ -1,0 +1,23 @@
+machine: komatsu-hm460
+name: Komatsu HM460-6 articulated dump truck
+config: standard body, 29.5R25 tyres (model -6 assumed; dash number NOT confirmed)
+units: N m (torque at the joint)
+notes:
+- plus/minus follow the URDF joint sign convention in the URDF header
+- 'verified: true only where the number is printed on the spec sheet'
+- refine with nova-scan torque once pins are read off the scan
+sources:
+- Dimension drawing p.23 of the same sheet, saved as reference image hm460-dimensions.png
+- 'Komatsu HM460-6 spec sheet (HM460-6-au-spec-2026): https://www.komatsu.com/content/dam/komatsu/sales-and-marketing-documents/brochures/trucks/hm460/HM460-6-au-spec-2026.pdf'
+joints:
+  J_ARTIC:
+    plus_nm: 254281
+    minus_nm: 254281
+    verified: false
+    source: 'estimate: steer cylinders 2 x 100 mm (estimated) at 28.4 MPa (spec) x 0.6 m arm (estimated)'
+  J_DUMP:
+    plus_nm: 1391671
+    minus_nm: 0
+    verified: false
+    source: 'estimate: 1.3 x (body 6500 kg est + payload 42000 kg spec) x g x 2.25 m (pivot to body centre); hoists are telescopic, bore not published'
+    holding_torque_full_load_nm: 1070516

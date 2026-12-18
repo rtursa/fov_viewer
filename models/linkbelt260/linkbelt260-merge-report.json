@@ -1,0 +1,137 @@
+{
+  "scans": [
+    "Link Belt 260.obj",
+    "Link Belt 260.obj",
+    "Link Belt 260 top.obj"
+  ],
+  "links": {
+    "BASE": {
+      "reference": "Link Belt 260.obj",
+      "reference_faces": 26465,
+      "added": [
+        {
+          "scan": "Link Belt 260.obj",
+          "faces": 35308,
+          "median_gap_before_m": 0.035,
+          "median_gap_after_m": 0.027,
+          "icp_shift_m": 0.038,
+          "icp_rot_deg": 2.3,
+          "result": "merged",
+          "new_faces_added": 3775
+        },
+        {
+          "scan": "Link Belt 260 top.obj",
+          "faces": 16828,
+          "median_gap_before_m": 0.055,
+          "median_gap_after_m": 0.047,
+          "icp_shift_m": 0.04,
+          "icp_rot_deg": 177.5,
+          "result": "rejected (ICP moved too far or did not converge; scan part not merged)"
+        }
+      ],
+      "merged_faces": 30240
+    },
+    "CABIN": {
+      "reference": "Link Belt 260.obj",
+      "reference_faces": 19868,
+      "added": [
+        {
+          "scan": "Link Belt 260.obj",
+          "faces": 23360,
+          "median_gap_before_m": 0.05,
+          "median_gap_after_m": 0.037,
+          "icp_shift_m": 0.047,
+          "icp_rot_deg": 0.8,
+          "result": "merged",
+          "new_faces_added": 3696
+        },
+        {
+          "scan": "Link Belt 260 top.obj",
+          "faces": 50809,
+          "median_gap_before_m": 0.2,
+          "median_gap_after_m": 0.105,
+          "icp_shift_m": 0.285,
+          "icp_rot_deg": 39.7,
+          "result": "rejected (ICP moved too far or did not converge; scan part not merged)"
+        }
+      ],
+      "merged_faces": 23564
+    },
+    "BOOM": {
+      "reference": "Link Belt 260.obj",
+      "reference_faces": 3650,
+      "added": [
+        {
+          "scan": "Link Belt 260.obj",
+          "faces": 3298,
+          "median_gap_before_m": 0.112,
+          "median_gap_after_m": 0.081,
+          "icp_shift_m": 0.126,
+          "icp_rot_deg": 3.9,
+          "result": "rejected (ICP moved too far or did not converge; scan part not merged)"
+        },
+        {
+          "scan": "Link Belt 260 top.obj",
+          "faces": 4653,
+          "median_gap_before_m": 0.15,
+          "median_gap_after_m": 0.092,
+          "icp_shift_m": 0.825,
+          "icp_rot_deg": 57.5,
+          "result": "rejected (ICP moved too far or did not converge; scan part not merged)"
+        }
+      ],
+      "merged_faces": 3650
+    },
+    "STICK": {
+      "reference": "Link Belt 260.obj",
+      "reference_faces": 5052,
+      "added": [
+        {
+          "scan": "Link Belt 260.obj",
+          "faces": 306,
+          "median_gap_before_m": 0.069,
+          "median_gap_after_m": 0.043,
+          "icp_shift_m": 0.344,
+          "icp_rot_deg": 15.5,
+          "result": "merged",
+          "new_faces_added": 97
+        },
+        {
+          "scan": "Link Belt 260 top.obj",
+          "faces": 688,
+          "median_gap_before_m": 0.121,
+          "median_gap_after_m": 0.058,
+          "icp_shift_m": 0.212,
+          "icp_rot_deg": 35.7,
+          "result": "rejected (ICP moved too far or did not converge; scan part not merged)"
+        }
+      ],
+      "merged_faces": 5149
+    },
+    "SHOVEL": {
+      "reference": "Link Belt 260.obj",
+      "reference_faces": 5450,
+      "added": [
+        {
+          "scan": "Link Belt 260.obj",
+          "faces": 1894,
+          "median_gap_before_m": 0.192,
+          "median_gap_after_m": 0.084,
+          "icp_shift_m": 1.152,
+          "icp_rot_deg": 174.1,
+          "result": "rejected (ICP moved too far or did not converge; scan part not merged)"
+        },
+        {
+          "scan": "Link Belt 260 top.obj",
+          "faces": 2401,
+          "median_gap_before_m": 0.158,
+          "median_gap_after_m": 0.112,
+          "icp_shift_m": 0.311,
+          "icp_rot_deg": 26.4,
+          "result": "rejected (ICP moved too far or did not converge; scan part not merged)"
+        }
+      ],
+      "merged_faces": 5450
+    }
+  }
+}

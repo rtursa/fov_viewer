@@ -1,0 +1,39 @@
+id: komatsu-wa475
+name: "Komatsu WA475-10 wheel loader"
+type: wheel_loader
+config: "standard boom, 4.2 m3 stockpile bucket (B.O.C.), 26.5R25 tyres (bucket/boom NOT confirmed)"
+sources:
+  - "Komatsu WA475-10 brochure (AESS942-02): https://komatsu.com/-/media/brochures/wheel-loaders/wa475_10_aess942_02.ashx"
+operating_weight_kg: 25510
+frame:
+  wheelbase_m: 3.45           # spec
+  tread_m: 2.30               # spec
+  width_over_tyres_m: 3.06    # spec
+  tyre_radius_m: 0.875        # 26.5R25 ~1.75 m dia (estimated from size)
+  tyre_width_m: 0.70          # estimated
+  overall_length_m: 9.185     # spec, bucket on ground
+  cab_top_m: 3.50             # spec, height to ROPS cab
+  stack_top_m: 3.45           # spec
+  hitch_height_m: 1.20        # spec
+  ground_clearance_m: 0.52    # spec
+  steer_deg: 35               # spec
+lift:
+  hinge_max_m: 4.37           # spec
+  hinge_carry_m: 0.58         # spec
+  hinge_ground_m: 0.50        # estimated (bucket flat on ground)
+  dig_depth_m: 0.105          # spec
+  dump_clearance_45_m: 3.075  # spec
+  reach_45_m: 1.35            # spec, from front of tyres
+  reach_arm_level_m: 2.935    # spec, from front of tyres
+  pivot_z_m: 2.15             # estimated (lift-arm pivot height)
+bucket:
+  width_m: 3.17               # spec
+  capacity_m3: 4.2            # spec
+  breakout_kn: 197.2          # spec
+relief_mpa: 35.3              # spec loader control
+steer_relief_mpa: 24.5        # spec
+static_tipping_kg: 20540      # spec, straight
+cylinders:
+  lift: {count: 2, bore_mm: 150, stroke_mm: 764, rod_mm: 90, estimated: false, note: "bore/stroke spec, rod estimated"}
+  bucket: {count: 1, bore_mm: 180, stroke_mm: 540, rod_mm: 100, estimated: false, note: "bore/stroke spec, rod estimated"}
+  steer: {count: 2, bore_mm: 90, rod_mm: 50, estimated: true}

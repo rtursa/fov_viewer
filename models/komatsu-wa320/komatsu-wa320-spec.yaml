@@ -1,0 +1,40 @@
+id: komatsu-wa320
+name: "Komatsu WA320-8 wheel loader"
+type: wheel_loader
+config: "standard boom, 2.8 m3 general-purpose bucket pin-on B.O.C., 20.5R25 tyres (bucket NOT confirmed; numbers are the GP pin-on column of the brochure table)"
+sources:
+  - "Dimension page p.15 of the brochure, saved as reference image wa320-dimensions.png"
+  - "Komatsu WA320-8 brochure (EN-WA320-8-BR01-1226-V6): https://www.komatsu.com/content/dam/komatsu/sales-and-marketing-documents/brochures/wheel-loaders/wa320/EN-WA320-8-BR01-1226-V6.pdf"
+operating_weight_kg: 15480
+frame:
+  wheelbase_m: 3.03           # spec
+  tread_m: 2.05               # spec
+  width_over_tyres_m: 2.59    # spec
+  tyre_radius_m: 0.74         # 20.5R25 ~1.48 m dia (estimated from size)
+  tyre_width_m: 0.52          # estimated
+  overall_length_m: 7.69      # spec (GP pin-on)
+  cab_top_m: 3.20             # spec
+  stack_top_m: 3.04           # spec
+  hitch_height_m: 1.085       # spec
+  ground_clearance_m: 0.425   # spec
+  steer_deg: 38.5             # spec
+lift:
+  hinge_max_m: 4.005          # spec (standard boom)
+  hinge_carry_m: 0.545        # spec (standard boom, carry)
+  hinge_ground_m: 0.42        # estimated (bucket flat on ground)
+  dig_depth_m: 0.165          # spec (GP pin-on, 0 deg)
+  dump_clearance_45_m: 2.88   # spec (GP pin-on)
+  reach_45_m: 1.00            # spec (GP pin-on)
+  reach_arm_level_m: 2.50     # spec (GP pin-on)
+  pivot_z_m: 1.90             # estimated (lift-arm pivot height)
+bucket:
+  width_m: 2.74               # spec
+  capacity_m3: 2.8            # spec (GP pin-on, heaped)
+  breakout_kn: 162            # spec (GP pin-on)
+relief_mpa: 20.6              # spec loader
+steer_relief_mpa: 20.7        # spec
+static_tipping_kg: 11500      # spec (GP pin-on, straight)
+cylinders:
+  lift: {count: 2, bore_mm: 120, stroke_mm: 729, rod_mm: 70, estimated: false, note: "bore/stroke spec, rod estimated"}
+  bucket: {count: 1, bore_mm: 150, stroke_mm: 558, rod_mm: 80, estimated: false, note: "bore/stroke spec, rod estimated"}
+  steer: {count: 2, bore_mm: 70, stroke_mm: 453, rod_mm: 40, estimated: false, note: "bore/stroke spec, rod estimated"}

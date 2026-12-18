@@ -1,0 +1,36 @@
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; font: 13px/1.35 system-ui, -apple-system, "Segoe UI", sans-serif; color: #e6e6e6; background: #1b1d21; }
+body { display: flex; overflow: hidden; }
+#side { width: 340px; min-width: 340px; height: 100%; overflow-y: auto; padding: 10px 12px 30px; background: #24272c; border-right: 1px solid #333; }
+h1 { font-size: 16px; margin: 2px 0 10px; }
+h2 { font-size: 13px; margin: 0 0 6px; display: flex; align-items: center; gap: 6px; text-transform: uppercase; letter-spacing: .04em; color: #aab; }
+h2 .btns { margin-left: auto; display: flex; gap: 4px; }
+section { border-top: 1px solid #353840; padding: 10px 0; }
+label { display: block; margin: 4px 0; }
+label.chk { display: inline-flex; align-items: center; gap: 4px; }
+select, input[type=number], input[type=text] { width: 100%; background: #1b1d21; color: #eee; border: 1px solid #444; border-radius: 3px; padding: 3px 5px; font: inherit; }
+input[type=checkbox] { margin: 0; }
+button { background: #3a3f48; color: #eee; border: 1px solid #555; border-radius: 3px; padding: 4px 9px; font: inherit; cursor: pointer; }
+button:hover { background: #47505c; }
+button.small { padding: 1px 7px; font-size: 12px; text-transform: none; letter-spacing: 0; }
+.row { display: flex; gap: 8px; align-items: center; margin: 6px 0; flex-wrap: wrap; }
+.muted { color: #8d93a0; font-size: 12px; }
+.joint { display: grid; grid-template-columns: 82px 1fr 58px; gap: 6px; align-items: center; margin: 3px 0; }
+.joint span:last-child { text-align: right; font-variant-numeric: tabular-nums; }
+#camList .cam { display: flex; align-items: center; gap: 6px; padding: 3px 5px; border-radius: 3px; cursor: pointer; }
+#camList .cam.sel { background: #3a4150; }
+#camList .sw { width: 12px; height: 12px; border-radius: 2px; flex: none; }
+#camList .cam .lens { margin-left: auto; color: #8d93a0; font-size: 11px; }
+#camEdit { margin-top: 6px; padding: 6px; background: #1f2226; border-radius: 4px; }
+#camEdit .g3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 4px; }
+#camEdit .g3 label { margin: 0; font-size: 11px; color: #9aa; }
+#legend { display: flex; flex-wrap: wrap; gap: 4px 10px; margin: 6px 0; font-size: 12px; }
+#legend i { display: inline-block; width: 11px; height: 11px; border-radius: 2px; margin-right: 4px; vertical-align: -1px; }
+#stats { width: 100%; border-collapse: collapse; font-size: 12px; margin-top: 4px; }
+#stats th, #stats td { padding: 2px 4px; text-align: right; border-bottom: 1px solid #333; }
+#stats th:first-child, #stats td:first-child { text-align: left; }
+main { flex: 1; position: relative; min-width: 0; }
+canvas { display: block; width: 100%; height: 100%; }
+#previewLabels div { position: absolute; font-size: 11px; padding: 1px 5px; background: rgba(0,0,0,.6); border-radius: 2px; pointer-events: none; }
+#status { position: absolute; top: 8px; right: 10px; font-size: 12px; color: #ccc; background: rgba(0,0,0,.45); padding: 3px 8px; border-radius: 3px; }
+#status:empty { display: none; }

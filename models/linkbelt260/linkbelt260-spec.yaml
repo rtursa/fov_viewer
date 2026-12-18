@@ -1,0 +1,49 @@
+id: linkbelt260
+name: "Link-Belt 260 X4S hydraulic excavator"
+type: excavator
+config: "5.85 m HD boom, 3.00 m arm, 800 mm shoes, standard cab (X4S and 3.00 m arm assumed; NOT confirmed on the machine)"
+sources:
+  - "Link-Belt 260 X4S brochure (specs p16-19; travel-dimension drawing p19 saved as linkbelt260-dimensions.png): https://en.lbxco.com/wp-content/uploads/2023/03/Link-Belt-260-X4S-Brochure.pdf"
+  - "Reference photo: Kirby-Smith 260 X4S product image (linkbelt260-photo.png)"
+operating_weight_kg: 26000    # spec (800 mm shoes, 5.85 boom, 3.00 arm, 810 kg bucket, 5050 kg counterweight)
+undercarriage:
+  track_length_m: 4.65        # spec (scan measured 4.58)
+  tumbler_length_m: 3.84      # spec
+  gauge_m: 2.59               # spec
+  shoe_width_m: 0.80          # spec
+  ground_clearance_m: 0.44    # spec
+  track_height_m: 0.95        # estimated
+upper:
+  tail_swing_radius_m: 2.99   # spec
+  counterweight_clearance_m: 1.11  # spec
+  cab_top_height_m: 3.02      # spec (standard cab; scan measured 2.95)
+  width_m: 2.81               # spec (upper structure width)
+  cab_width_m: 1.00           # estimated
+  cab_length_m: 1.70          # estimated
+  boom_foot_x_m: 0.15         # estimated
+arm:
+  boom_length_m: 5.85         # spec
+  stick_length_m: 3.00        # spec
+  bucket_width_m: 1.30        # estimated
+  boom_bend_deg: 28           # estimated
+targets:                      # spec working range, 3.00 m arm
+  max_reach_ground_m: 10.10
+  max_dig_depth_m: 6.90
+  max_cut_height_m: 9.76
+  max_load_height_m: 6.76
+forces:
+  bucket_iso_kn: 162          # spec (176 with auto power boost)
+  stick_iso_kn: 120           # spec, 3.00 m arm (130 with auto power boost)
+  swing_torque_knm: 74.9      # spec
+  relief_mpa: 34.3            # spec
+  heavy_lift_mpa: 37.3        # spec power boost
+  swing_relief_mpa: 28.9      # spec
+masses_kg:
+  boom: 2200
+  stick: 1100
+  bucket: 810                 # spec
+  payload: 2000
+cylinders:                    # spec bore x stroke, rods estimated
+  boom: {count: 2, bore_mm: 130, rod_mm: 90, stroke_mm: 1335, estimated: false, note: "rod estimated"}
+  stick: {count: 1, bore_mm: 145, rod_mm: 100, stroke_mm: 1660, estimated: false, note: "rod estimated"}
+  bucket: {count: 1, bore_mm: 130, rod_mm: 90, stroke_mm: 1070, estimated: false, note: "rod estimated"}

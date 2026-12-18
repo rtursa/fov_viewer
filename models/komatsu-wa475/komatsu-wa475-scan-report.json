@@ -1,0 +1,55 @@
+{
+  "spec_urdf": "komatsu-wa475.urdf",
+  "scan": "Komatsu WA475.obj + WA475 Komatsu top.obj",
+  "scan_pose": {
+    "J_ARTIC": -0.0612,
+    "J_LIFT": -0.3975,
+    "J_EE_PITCH": -0.5817
+  },
+  "fit_quality": {
+    "scan_points_within_25cm_of_model": 0.575,
+    "model_surface_seen_by_scan": 0.752
+  },
+  "links": {
+    "BASE": {
+      "scan_faces": 44743,
+      "used": "scan mesh visual + spec primitive collision",
+      "dropped_fragment_faces": 1981,
+      "scan_extent_m": [
+        5.26,
+        3.34,
+        3.69
+      ]
+    },
+    "FRONT_FRAME": {
+      "scan_faces": 13777,
+      "used": "scan mesh visual + spec primitive collision",
+      "dropped_fragment_faces": 719,
+      "scan_extent_m": [
+        3.1,
+        4.09,
+        2.67
+      ]
+    },
+    "LIFT_ARM": {
+      "scan_faces": 5089,
+      "used": "scan mesh visual + spec primitive collision",
+      "dropped_fragment_faces": 779,
+      "scan_extent_m": [
+        3.42,
+        2.18,
+        1.37
+      ]
+    },
+    "SHOVEL": {
+      "scan_faces": 12412,
+      "used": "scan mesh visual + spec primitive collision",
+      "dropped_fragment_faces": 200,
+      "scan_extent_m": [
+        1.86,
+        3.88,
+        2.06
+      ]
+    }
+  }
+}

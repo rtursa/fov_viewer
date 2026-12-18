@@ -1,0 +1,29 @@
+machine: komatsu-wa475
+name: Komatsu WA475-10 wheel loader
+config: standard boom, 4.2 m3 stockpile bucket (B.O.C.), 26.5R25 tyres (bucket/boom NOT confirmed)
+units: N m (torque at the joint)
+notes:
+- plus/minus follow the URDF joint sign convention in the URDF header
+- 'verified: true only where the number is printed on the spec sheet'
+- refine with nova-scan torque once pins are read off the scan
+sources:
+- 'Komatsu WA475-10 brochure (AESS942-02): https://komatsu.com/-/media/brochures/wheel-loaders/wa475_10_aess942_02.ashx'
+joints:
+  J_ARTIC:
+    plus_nm: 81438
+    minus_nm: 81438
+    verified: false
+    source: 'estimate: steer cylinders 2 x 90 mm (estimated) at 24.5 MPa (spec) x 0.55 m arm'
+  J_LIFT:
+    plus_nm: 770396
+    minus_nm: 493053
+    verified: false
+    source: lift cylinders 2 x 150 mm (spec) at 35.3 MPa (spec) x 0.65 m moment arm (estimated)
+    static_tipping_moment_nm: 835806
+    margin_vs_tipping: 0.92
+  J_EE_PITCH:
+    plus_nm: 260737
+    minus_nm: 260737
+    verified: false
+    source: spec breakout 197.2 kN x 1.32 m (hinge to 0.1 m behind the edge); dump assumed equal
+    cylinder_force_kn: 853.4

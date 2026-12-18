@@ -1,0 +1,54 @@
+machine: cat320
+name: Cat 320 hydraulic excavator (next generation)
+config: 5.7 m HD reach boom, 2.9 m HD reach stick, 1.19 m3 HD bucket
+units: N m (torque at the joint)
+notes:
+- plus/minus follow the URDF joint sign convention in the URDF header
+- 'verified: true only where the number is printed on the spec sheet'
+- refine with nova-scan torque once pins are read off the scan
+sources:
+- 'Cat 320 product page (public spec sheet): https://www.cat.com/en_MX/products/new/equipment/excavators/medium-excavators/126534.html'
+- 'Cat 320 brochure CM20241204-01715-b124f (weight 22 600 kg, ISO forces 141/107 kN): https://s7d2.scene7.com/is/content/Caterpillar/CM20241204-01715-b124f'
+- 'Cat 320 Technical Specifications CM20240923-8afa4-9812b (dimensions p4 saved as cat320-dimensions.png; cylinder bores/strokes): https://s7d2.scene7.com/is/content/Caterpillar/CM20240923-8afa4-9812b'
+joints:
+  J_TURN:
+    plus_nm: 82000.0
+    minus_nm: 82000.0
+    source: 'spec: max swing torque'
+    verified: true
+  J_BOOM:
+    plus_nm: 514435
+    minus_nm: 256324
+    source: 'estimate: 2 x 120/85 mm cylinder(s) at 35.0 MPa x 0.95 x 0.68 m moment arm (moment arm estimated = 0.12 x boom length)'
+    verified: false
+    gravity_full_reach_nm: 394728
+    margin_vs_gravity: 1.3
+  J_STICK:
+    plus_nm: 477313
+    minus_nm: 477313
+    source: spec ISO stick digging force 107 kN x stick pin->tip 4.46 m (ISO 6015 radius). The ISO force is stick-in (crowd) = minus; stick-out
+      assumed equal
+    verified: false
+    cylinder_force_kn: 511.8
+    implied_moment_arm_m: 0.933
+  J_EE_PITCH:
+    plus_nm: 220083
+    minus_nm: 220083
+    source: spec ISO bucket digging force 141 kN x bucket radius 1.56 m (radius fitted to spec working ranges); dump direction assumed equal
+    verified: false
+    cylinder_force_kn: 376.0
+    implied_moment_arm_m: 0.585
+kinematics:
+  Lb: 5.7
+  Ls: 2.9
+  k_min: -0.65
+  k_max: 2.7
+  xf: 0.1457
+  zf: 1.9195
+  a_min: -0.8235
+  a_max: 0.9763
+  s_min: 0.49
+  s_max: 2.548
+  Lk: 1.5609
+kinematics_note: zf = boom-foot pin height above ground, Lk = bucket pin to tip, a/s/k = boom/stick/bucket ranges (rad)
+z_turn_m: 1.0

@@ -1,0 +1,56 @@
+{
+  "scans": [
+    "Komatsu 460 wheeled loader.obj",
+    "Komatsu 460 top of cab.obj"
+  ],
+  "links": {
+    "BASE": {
+      "reference": "Komatsu 460 wheeled loader.obj",
+      "reference_faces": 28352,
+      "added": [
+        {
+          "scan": "Komatsu 460 top of cab.obj",
+          "faces": 41227,
+          "median_gap_before_m": 0.165,
+          "median_gap_after_m": 0.154,
+          "icp_shift_m": 0.384,
+          "icp_rot_deg": 2.4,
+          "result": "rejected (ICP moved too far or did not converge; scan part not merged)"
+        }
+      ],
+      "merged_faces": 28352
+    },
+    "REAR_FRAME": {
+      "reference": "Komatsu 460 wheeled loader.obj",
+      "reference_faces": 23511,
+      "added": [
+        {
+          "scan": "Komatsu 460 top of cab.obj",
+          "faces": 7566,
+          "median_gap_before_m": 0.135,
+          "median_gap_after_m": 0.113,
+          "icp_shift_m": 0.176,
+          "icp_rot_deg": 2.3,
+          "result": "rejected (ICP moved too far or did not converge; scan part not merged)"
+        }
+      ],
+      "merged_faces": 23511
+    },
+    "BODY": {
+      "reference": "Komatsu 460 wheeled loader.obj",
+      "reference_faces": 12410,
+      "added": [
+        {
+          "scan": "Komatsu 460 top of cab.obj",
+          "faces": 13186,
+          "median_gap_before_m": 0.202,
+          "median_gap_after_m": 0.179,
+          "icp_shift_m": 0.417,
+          "icp_rot_deg": 4.6,
+          "result": "rejected (ICP moved too far or did not converge; scan part not merged)"
+        }
+      ],
+      "merged_faces": 12410
+    }
+  }
+}
